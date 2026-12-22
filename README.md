@@ -1,14 +1,18 @@
 # Hi, I'm Talha 👋
 
-**Software Engineer @ Microsoft** (Planetary Computer, Cloud + AI) · MS CS (AI/ML) @ Northwestern
+**Senior Software Engineer (AI/ML) @ Microsoft** · Vision-Language Models · Physical AI · On-Device ML
 
-I build **agent infrastructure**: MCP servers, typed tool contracts, and reliable services that let AI agents search, process and act on large geospatial datasets without a human driving every step. Before Microsoft I was an AI/ML graduate researcher at Northwestern (generative models and LLMs for materials discovery), a research intern on image enhancement for AR/VR, and an embedded engineer on satellite-tracking and radar control software.
+- At Microsoft (Planetary Computer, Azure) I built the MCP server behind **Planetary Computer Pro MCP Tools** (VS Code Marketplace): 35+ tools that let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial data. I also led thermal and low-light enhancement models for AR/VR, optimized to run on the Snapdragon X Elite NPU.
+- **18 published applied-ML papers** (160+ citations, 3 first-author), including fine-tuning LLMs with QLoRA to discover 6 new semiconductors validated by DFT.
+- Now focused on **physical AI**: combining 4 years of real-time embedded control (satellite antennas, radar) with small VLMs that run on robot hardware such as NVIDIA Jetson.
 
-**Focus:** AI agents & MCP · LLMs and vision-language models · model evaluation · generative models for science
+**Currently building:** vision-language-action policies (SmolVLA, diffusion policy) with LeRobot on LIBERO · RL post-training (PPO, GRPO) · ROS 2 Nav2/SLAM in Gazebo
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mntalhakilic)
+[![X](https://img.shields.io/badge/-@mtalha__kilic-000000?style=flat&logo=x&logoColor=white)](https://x.com/mtalha_kilic)
 [![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=57IyE-MAAAAJ)
 [![Substack](https://img.shields.io/badge/-Substack-FF6719?style=flat&logo=substack&logoColor=white)](https://talhakilic.substack.com)
+[![Website](https://img.shields.io/badge/-mntalha.github.io-222222?style=flat&logo=githubpages&logoColor=white)](https://mntalha.github.io)
 
 ---
 
@@ -16,8 +20,8 @@ I build **agent infrastructure**: MCP servers, typed tool contracts, and reliabl
 
 | Project | What it is |
 |---|---|
+| **[edge-vlm-robot](https://github.com/mntalha/edge-vlm-robot)** | A 2.35M-parameter VLM built from scratch (ViT, RoPE, GQA, SwiGLU, KV cache) as the skill planner of a fetch robot on NVIDIA Jetson; behavior cloning, SmolVLM LoRA, INT8/INT4, ONNX/TensorRT |
 | **[Sidelight](https://github.com/mntalha/Sidelight)** | Desktop AI agent for Windows: sees your screen (screenshot + UI Automation tree), answers, points at the right control, and can carry out tasks step by step with confirmation before risky actions |
-| **[edge-vlm-robot](https://github.com/mntalha/edge-vlm-robot)** | A small vision-language model for a fetch robot on NVIDIA Jetson: ViT from scratch → SmolVLM + LoRA → INT8/INT4 → TensorRT → ROS 2 |
 | **[vision-transformer-step-by-step](https://github.com/mntalha/vision-transformer-step-by-step)** · [live](https://mntalha.github.io/vision-transformer-step-by-step/vit_steps.html) | A tiny Vision Transformer in NumPy you can watch work: classification, detection (DETR-style) and segmentation |
 | **[transformer-step-by-step](https://github.com/mntalha/transformer-step-by-step)** · [live](https://mntalha.github.io/transformer-step-by-step/transformer_steps.html) | Interactive walkthrough of a tiny GPT-style transformer: where Q, K and V are made, used and mixed |
 | **How AI Models Work** 🔒 | Hands-on course on how LLMs, VLMs and agents are built: pre-training, post-training, RL, safety, tools — a CPU notebook per chapter |
@@ -29,12 +33,16 @@ I build **agent infrastructure**: MCP servers, typed tool contracts, and reliabl
 
 🔒 = private for now, available on request.
 
-### Publications
+### Selected publications
+
+18 published papers, 160+ citations, 3 as first author.
 
 - **Kilic** et al., **Evaluating large language models for inverse semiconductor design** — *Digital Discovery*, 2026 · [paper](https://doi.org/10.1039/D5DD00544B) · [code](https://github.com/mntalha/LLM_Atom_Gen)
-- Li et al., **Hybrid-LLM-GNN: integrating LLMs and graph neural networks for materials property prediction** — *Digital Discovery*, 2025
-- Chakrabarty et al., **Predicting lattice parameters from atomic-scale images of 2D materials using deep learning** — *J. Phys. Chem. C*, 2026
 - Chakrabarty et al., **Can vision-language models predict atomic structures of 2D materials?** — *IEEE ICMLA*, 2026
+- Li et al., **Hybrid-LLM-GNN: integrating LLMs and graph neural networks for materials property prediction** — *Digital Discovery*, 2025
+- Mao et al., **A deep learning-based crystal plasticity finite element model** — *Scripta Materialia*, 2025
+- Jin et al., **Approaching image intensifier tube low-light performance with CMOS SPAD cameras in size- and power-constrained applications** — *Proc. SPIE 13454*, 2025
+- **Kilic** et al., **Tackling the nonlinearity problem in inverse modeling: mixture density network-backed quantized autoencoder** — *IEEE ICMLA*, 2024
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=57IyE-MAAAAJ).
 
