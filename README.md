@@ -1,10 +1,10 @@
 # Hi, I'm Talha 👋
 
-**Senior Software Engineer (AI/ML) @ Microsoft** · Planetary Computer, Azure
+**Senior Software Engineer (AI/ML) @ Microsoft** · Specialized Cloud, Cloud + AI
 
 **Vision-language models · Physical AI · On-device ML**
 
-Working on ML that runs where it's needed. At Microsoft this includes the MCP server behind the public [Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) for GitHub Copilot and on-device vision models (thermal and low-light enhancement, super-resolution) for the Snapdragon X Elite NPU, developed together with the Planetary Computer, silicon, product and research teams. Previously a graduate ML researcher at Northwestern (LLMs and generative models for materials discovery) and, before that, an embedded software engineer on real-time control software for satellite antennas and radar.
+Working on ML that runs where it's needed. At Microsoft this includes the MCP server behind the public [Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) for GitHub Copilot and on-device vision models (thermal and low-light enhancement, super-resolution) for the Snapdragon X Elite NPU, developed together with engineering, silicon, product and research teams across Microsoft. Previously a graduate ML researcher at Northwestern (LLMs and generative models for materials discovery) and, before that, an embedded software engineer on real-time control software for satellite antennas and radar.
 
 **Now focused on physical AI:** small VLMs and vision-language-action policies that run on robot hardware such as NVIDIA Jetson; currently VLA manipulation policies with LeRobot (SmolVLA, diffusion policy) on LIBERO, RL post-training (PPO, GRPO) and ROS 2 Nav2/SLAM in Gazebo.
 
