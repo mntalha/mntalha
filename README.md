@@ -1,6 +1,6 @@
 # Hi, I'm Talha 👋
 
-**Senior Software Engineer (AI/ML) @ Microsoft** · Specialized Cloud, Cloud + AI
+**Machine learning engineer · 6+ years** · now at Microsoft (Specialized Cloud, Cloud + AI)
 
 **Vision-language models · Physical AI · On-device ML**
 
