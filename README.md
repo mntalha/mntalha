@@ -1,6 +1,6 @@
 # Hi, I'm Talha 👋
 
-**Senior Software Engineer (AI/ML) @ Microsoft** · Planetary Computer, Azure · Vancouver, BC
+**Senior Software Engineer (AI/ML) @ Microsoft** · Planetary Computer, Azure
 
 **Vision-language models · Physical AI · On-device ML**
 
