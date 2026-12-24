@@ -13,7 +13,7 @@ Working where AI meets hardware. I started as an electrical engineer on real-tim
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mntalhakilic)
 [![X](https://img.shields.io/badge/-@mtalha__kilic-000000?style=flat&logo=x&logoColor=white)](https://x.com/mtalha_kilic)
-[![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=57IyE-MAAAAJ)
+[![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=N0E03WwAAAAJ)
 [![Website](https://img.shields.io/badge/-mntalha.github.io-555555?style=flat&logo=githubpages&logoColor=white)](https://mntalha.github.io)
 [![Substack](https://img.shields.io/badge/-Substack-FF6719?style=flat&logo=substack&logoColor=white)](https://talhakilic.substack.com)
 
